@@ -1,0 +1,25 @@
+{
+  "name": "aps-mcp-security",
+  "version": "1.1.0",
+  "description": "APS-MCP: The first formal security standard for MCP (Model Context Protocol) tool integrations",
+  "keywords": [
+    "mcp",
+    "security",
+    "ai-agents",
+    "agent-passport-standard",
+    "model-context-protocol",
+    "json-schema",
+    "policy"
+  ],
+  "homepage": "https://github.com/cezexPL/aps-mcp-security",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cezexPL/aps-mcp-security.git"
+  },
+  "license": "MIT",
+  "author": "cezexPL",
+  "files": [
+    "mcp-security-profile.schema.json",
+    "examples/"
+  ]
+}
